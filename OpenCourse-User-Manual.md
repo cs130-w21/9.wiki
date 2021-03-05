@@ -4,4 +4,7 @@ https://github.com/cs130-w21/9/labels/story
 ## Installing OpenCourse
 Since our application has not yet been published on the internet, using OpenCourse currently requires a local installation.
 Before actually installing OpenCourse, we need to assure that your system has the necessary runtime and package manager required for using the application.
+1. run 'node -v' to check if you have nodejs installed
+* If not, then download it from [here ](https://nodejs.org/en/)
+
 ## Using OpenCourse
