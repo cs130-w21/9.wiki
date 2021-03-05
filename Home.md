@@ -1,8 +1,6 @@
 # OpenCourse User Manual
 ## User Story
-* https://github.com/cs130-w21/9/issues/7
-* https://github.com/cs130-w21/9/issues/8
-* https://github.com/cs130-w21/9/issues/12
-* https://github.com/cs130-w21/9/issues/78
+Below is the link to our user stories that are written from the perspective of an end user which depict all descriptions of features of OpenCourse
+https://github.com/cs130-w21/9/labels/story
 ## Installing OpenCourse
 ## How To Use
