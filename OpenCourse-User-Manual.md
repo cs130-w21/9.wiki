@@ -23,7 +23,7 @@ An example of the above commands can be seen in the image below. Simply change t
   <img width="563" alt="Screen Shot 2021-03-06 at 12 05 20 AM" src="https://user-images.githubusercontent.com/36824353/110199919-b9198a00-7e0f-11eb-8471-9f3e15571f96.png">
 </p>
 
-5. Lastly, open a new terminal window to install nodemon, which is needed since the user will boot up the server due to installing locally. You can either install nodemon globally on your system using `sudo npm install -g nodemon` or install as a development dependency within the 'opencourse-backend' directory using `npm install --save-dev nodemon`. It is recommended to install globally to avoid any issues. See image below.
+5. Lastly, open a new terminal window and change your directory this time to `opencourse-backend` to install nodemon, which is required since the user will boot up the server due to installing locally. You can either install nodemon globally on your system using `sudo npm install -g nodemon` or install as a development dependency using `npm install --save-dev nodemon`. It is recommended to install globally to avoid any issues. See image below.
 
 <p align="center">
 
