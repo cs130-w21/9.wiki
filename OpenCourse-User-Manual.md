@@ -7,8 +7,11 @@ Since we have not yet published OpenCourse on the internet, using the applicatio
 Before actually installing OpenCourse, we need to assure that your system has the necessary runtime and package manager required for using the application.
 1. In a terminal emulator, run 'node -v' to check if you have Node.js installed. If you do, you should get a version output such as v15.8.0
    * If your machine outputs something else such as command not found, then download Node.js from their official website [here ](https://nodejs.org/en/)
+
 2. Next, clone the OpenCourse repository from Github [here ](https://github.com/cs130-w21/9) using git or simply just download as a zip file.
+
 3. Now open a terminal window and change your directory into the '9' directory within the downloaded repository where you will see multiple files / folders of which two are labeled 'opencourse-app' and 'opencourse-backend'.
+
 4. Within your terminal window, change directories into 'opencourse-app' and run the command 'npm install' to install the required dependencies that your system may not have. 
    * You will also have to run 'npm install @material-ui/core' if 'npm install' from above did not do so already for you. Material Ui is the react framework that our app uses for the card motifs.
    * Additionally, you must also run 'npm install firebase' for the firebase module which is used to verify logging in. 
