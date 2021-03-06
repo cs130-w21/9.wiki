@@ -10,20 +10,26 @@ Before actually installing OpenCourse, we need to assure that your system has th
 
 2. Next, clone the OpenCourse repository from Github [here ](https://github.com/cs130-w21/9) using `git clone https://github.com/cs130-w21/9` or simply just download the repository as a .zip file.
 
-3. Now open a terminal window and change your directory into the '9' directory within the downloaded repository where running `ls` will output multiple files / folders of which two are labeled `opencourse-app` and `opencourse-backend`.
+3. Now open a terminal window and change your directory using `cd 9` into the '9' directory within the downloaded repository. Now running `ls` will output multiple files / folders of which two are `opencourse-app` and `opencourse-backend`. One folder is for the frontend environment and the other is for the backend one.
 
 
-4. Within your terminal window, change directories into `opencourse-app` and run the command `npm install` to install the required dependencies that your system may not have. 
+4. Within that terminal window, change directories once more into `opencourse-app` using `cd opencourse-app` and then run the command `npm install` to install the required dependencies that your system may not have. 
 
    * Note you will also have to run `npm install @material-ui/core` if `npm install` from above did not do so already for you. Material UI is the react framework that our app uses for the card motifs.
-   * Additionally, within the 'opencourse-app' directory you must also run `npm install firebase` for the firebase module which is used to verify logging in. 
+   * Additionally, within the same 'opencourse-app' directory you must also run `npm install firebase` for the firebase module which is used to verify logging in. 
 
-A summary of the above commands can be seen in the image below.
+An example of the above commands can be seen in the image below. Simply change the target commands as required. 
 <p align="center">
   <img width="563" alt="Screen Shot 2021-03-06 at 12 05 20 AM" src="https://user-images.githubusercontent.com/36824353/110199919-b9198a00-7e0f-11eb-8471-9f3e15571f96.png">
 </p>
 
-5. Lastly, open a new terminal window to install nodemon which is needed since the user will boot up the server due to installing locally. You can either install nodemon globally on your system using `sudo npm install -g nodemon` or install as a development dependency within the 'opencourse-backend' directory using `npm install --save-dev nodemon`. It is recommended to install globally to avoid any issues.
+5. Lastly, open a new terminal window to install nodemon, which is needed since the user will boot up the server due to installing locally. You can either install nodemon globally on your system using `sudo npm install -g nodemon` or install as a development dependency within the 'opencourse-backend' directory using `npm install --save-dev nodemon`. It is recommended to install globally to avoid any issues. See image below.
+
+<p align="center">
+
+<img width="556" alt="Screen Shot 2021-03-06 at 12 20 32 AM" src="https://user-images.githubusercontent.com/36824353/110200245-cf284a00-7e11-11eb-99b6-9dac939fa026.png">
+
+</p>
 
 Once the above all complete successfully, you can move on to the next steps below to begin using the application.
 
