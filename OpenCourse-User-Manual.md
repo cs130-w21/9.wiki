@@ -8,11 +8,11 @@ Before actually installing OpenCourse, we need to assure that your system has th
 1. In a terminal emulator, run `node -v` to check if you have Node.js installed. If you do, you should get a version output such as v15.8.0
    * If your machine outputs something else such as command not found, then download Node.js from their official website [here ](https://nodejs.org/en/)
 
-2. Next, clone the OpenCourse repository from Github [here ](https://github.com/cs130-w21/9) using git or simply just download as a zip file.
+2. Next, clone the OpenCourse repository from Github [here ](https://github.com/cs130-w21/9) using `git clone https://github.com/cs130-w21/9` or simply just download the repository as a .zip file.
 
 3. Now open a terminal window and change your directory into the '9' directory within the downloaded repository where you will see multiple files / folders of which two are labeled `opencourse-app` and `opencourse-backend`. This can be seen in the image below.
 
-<img width="767" alt="Screen Shot 2021-03-05 at 11 48 02 PM" src="https://user-images.githubusercontent.com/36824353/110199700-8753f380-7e0e-11eb-8b25-0abd78789793.png">
+
 
 
 4. Within your terminal window, change directories into `opencourse-app` and run the command `npm install` to install the required dependencies that your system may not have. 
