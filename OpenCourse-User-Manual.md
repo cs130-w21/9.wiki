@@ -1,15 +1,18 @@
 ## User Story
 Below is the link to the user stories that are written from the perspective of an end user which depict all descriptions of features of OpenCourse
 https://github.com/cs130-w21/9/labels/story
+
 ## Installing OpenCourse
-Since we have not yet published OpenCourse on the internet, using the application currently requires a local installation.
+Since we have not yet published OpenCourse on the internet, using the application currently requires a local installation on the end user's pc.
 Before actually installing OpenCourse, we need to assure that your system has the necessary runtime and package manager required for using the application.
-1. run 'node -v' to check if you have nodejs installed
-   * If not, then download it from [here ](https://nodejs.org/en/)
-2. Next, clone using git or download the OpenCourse repository from Github [here ](https://github.com/cs130-w21/9).
-3. Now using a terminal emulator, change your directory into the '9' directory within the downloaded repository and you will see multiple folders where two are labeled 'opencourse-app' and 'opencourse-backend'.
-4. Next, change directories into 'opencourse-app' and run 'npm install' to install any required dependencies that your system may not have. 
-   * You may also have to run 'npm install @material-ui/core' if 'npm install' from above didn't already for you.
-5. Lastly, you must install nodemon (either globally or locally within the 'opencourse-backend' directory) using 'sudo npm install -g nodemon'
+1. In a terminal emulator, run 'node -v' to check if you have Node.js installed. If you do, you should get a version output such as v15.8.0
+   * If your machine outputs something else such as command not found, then download Node.js from their official website [here ](https://nodejs.org/en/)
+2. Next, clone the OpenCourse repository from Github [here ](https://github.com/cs130-w21/9) using git or simply just download as a zip file.
+3. Now open a terminal window and change your directory into the '9' directory within the downloaded repository where you will see multiple files / folders of which two are labeled 'opencourse-app' and 'opencourse-backend'.
+4. Within your terminal window, change directories into 'opencourse-app' and run the command 'npm install' to install the required dependencies that your system may not have. 
+   * You will also have to run 'npm install @material-ui/core' if 'npm install' from above did not do so already for you. Material Ui is the react framework that our app uses for the card motifs.
+   * Additionally, you must also run 'npm install firebase' for the firebase module which is used to verify logging in. 
+5. Lastly, open a new terminal window to install nodemon which is needed to boot up the server since we are installing locally. You can either install nodemon globally on your sytsem using 'sudo npm install -g nodemon' or install as a development dependency within the 'opencourse-backend' directory using 'npm install --save-dev nodemon'
 Now you can begin to run the application.
+
 ## Using OpenCourse
