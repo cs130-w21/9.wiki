@@ -54,3 +54,7 @@ The image below displays the home page
 
 * To view an already existing course, simply click on the View button for the desired course and you will then be redirected to the course page in question.
   * From here, you will see a list in card view of the various topics for the specified course. Each topic is its own card and has a name and its description as to what that section is about. You can scroll through the various topics and, if interested in any, simply press the blue 'Learn' button on the respective card. You will now be redirected in a new tab to the website and can begin to study. To go back and select a different course, simply press the browser's back button or on the OpenCourse logo at the top left to return the home page.
+
+* To edit an already existing course, simply click on the Edit button on the desired course's card and you will then be directed to the edit page where you can enter a title, author, or description to edit. Once entered, press the blue button at the top right to save your changes.
+  
+* When you are finished using the application, simply press the logout button on the top left of the home page or just close the web window. In the two terminal windows, you can close them out or press ctrl -c to stop running.
