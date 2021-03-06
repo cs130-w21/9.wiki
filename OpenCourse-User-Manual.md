@@ -12,6 +12,7 @@ Before actually installing OpenCourse, we need to assure that your system has th
 
 3. Now open a terminal window and change your directory into the '9' directory within the downloaded repository where you will see multiple files / folders of which two are labeled `opencourse-app` and `opencourse-backend`. This can be seen in the image below.
 
+<img width="767" alt="Screen Shot 2021-03-05 at 11 48 02 PM" src="https://user-images.githubusercontent.com/36824353/110199700-8753f380-7e0e-11eb-8b25-0abd78789793.png">
 
 
 4. Within your terminal window, change directories into `opencourse-app` and run the command `npm install` to install the required dependencies that your system may not have. 
