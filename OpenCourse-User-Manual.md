@@ -1,0 +1,1 @@
+Welcome to the official wiki of OpenCourse! Use the pages on the right sidebar to begin. We recommend starting with the installation process which can also be found [here ](https://github.com/cs130-w21/9/wiki/Installing-Opencourse)
