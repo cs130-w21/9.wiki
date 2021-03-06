@@ -13,9 +13,11 @@ Before actually installing OpenCourse, we need to assure that your system has th
 3. Now open a terminal window and change your directory into the '9' directory within the downloaded repository where you will see multiple files / folders of which two are labeled 'opencourse-app' and 'opencourse-backend'.
 
 4. Within your terminal window, change directories into 'opencourse-app' and run the command 'npm install' to install the required dependencies that your system may not have. 
-   * You will also have to run 'npm install @material-ui/core' if 'npm install' from above did not do so already for you. Material Ui is the react framework that our app uses for the card motifs.
-   * Additionally, you must also run 'npm install firebase' for the firebase module which is used to verify logging in. 
-5. Lastly, open a new terminal window to install nodemon which is needed to boot up the server since we are installing locally. You can either install nodemon globally on your sytsem using 'sudo npm install -g nodemon' or install as a development dependency within the 'opencourse-backend' directory using 'npm install --save-dev nodemon'
+
+   * Note you will also have to run 'npm install @material-ui/core' if 'npm install' from above did not do so already for you. Material UI is the react framework that our app uses for the card motifs.
+   * Additionally, within the 'opencourse-app' directory you must also run 'npm install firebase' for the firebase module which is used to verify logging in. 
+
+5. Lastly, open a new terminal window to install nodemon which is needed since the user will boot up the server due to installing locally. You can either install nodemon globally on your system using 'sudo npm install -g nodemon' or install as a development dependency within the 'opencourse-backend' directory using 'npm install --save-dev nodemon'. It is recommended to install globally to avoid any issues.
 Now you can begin to run the application.
 
 ## Using OpenCourse
