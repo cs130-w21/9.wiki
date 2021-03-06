@@ -18,6 +18,7 @@ Before actually installing OpenCourse, we need to assure that your system has th
    * Additionally, within the 'opencourse-app' directory you must also run 'npm install firebase' for the firebase module which is used to verify logging in. 
 
 5. Lastly, open a new terminal window to install nodemon which is needed since the user will boot up the server due to installing locally. You can either install nodemon globally on your system using 'sudo npm install -g nodemon' or install as a development dependency within the 'opencourse-backend' directory using 'npm install --save-dev nodemon'. It is recommended to install globally to avoid any issues.
-Now you can begin to run the application.
+
+Once the above all complete successfully, you can move on to the next steps below to begin using the application.
 
 ## Using OpenCourse
