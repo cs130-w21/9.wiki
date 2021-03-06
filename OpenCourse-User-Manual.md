@@ -42,3 +42,7 @@ Now that all dependencies have been installed, you must open a new terminal wind
 
 Now you must open a new terminal window (while the other is still running) and navigate to the `opencourse-app` directory and run the command `npm start`. This will automatically redirect you to your web browser, and after a few seconds of waiting, guide you to the login page of OpenCourse hosted at http://localhost:3000/.
 ## Using OpenCourse
+Once OpenCourse is running you are met with a login page. Since this is your first time, you must sign up using a new account by inputting a username and password and then clicking the sign up button. Next time you choose to use the app you can login instead using the credentials you just input.
+Once you sign up, you are redirected to the main page of the app. 
+From here, you can choose to add a new course of your choice, view an existing course, or even edit an existing course.
+* To add a new course, simply press on the button Add Course where you will be prompted in a new page to input a title of your course, the author of the course, and a short description. Once completed press the blue Create Course button at the top right of the screen. 
