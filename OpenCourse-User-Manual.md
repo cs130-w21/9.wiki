@@ -12,6 +12,8 @@ Before actually installing OpenCourse, we need to assure that your system has th
 
 3. Now open a terminal window and change your directory into the '9' directory within the downloaded repository where you will see multiple files / folders of which two are labeled `opencourse-app` and `opencourse-backend`. This can be seen in the image below.
 
+
+
 4. Within your terminal window, change directories into `opencourse-app` and run the command `npm install` to install the required dependencies that your system may not have. 
 
    * Note you will also have to run `npm install @material-ui/core` if `npm install` from above did not do so already for you. Material UI is the react framework that our app uses for the card motifs.
