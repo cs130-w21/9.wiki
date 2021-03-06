@@ -1,1 +1,1 @@
-Welcome to the 9 wiki! To begin, click on the pages to the right
+Welcome to the official wiki of OpenCourse! Use the pages on the right sidebar to begin. We recommend starting with the installation process which can also be found here
