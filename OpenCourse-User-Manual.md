@@ -31,6 +31,6 @@ An example of the above commands can be seen in the image below. Simply change t
 
 </p>
 
-Once the above all complete successfully, you can move on to the next steps below to begin using the application.
+Once all of the above are completed successfully, you can move on to the next steps below to begin using the application.
 
 ## Using OpenCourse
